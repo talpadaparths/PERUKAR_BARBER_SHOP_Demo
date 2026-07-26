@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Perukar Barber Shop – NYC's premier barbershop since 2006. Professional haircuts, beard trims, hot shaves & more. Book your appointment today.">
+    <title>Barber Shop Website Demo | Perukar – NYC Premier Barber</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar" id="navbar" role="banner">
+        <div class="logo">
+            <i class="fas fa-cut" aria-hidden="true"></i>
+            <div>
+                <span class="logo-name">PERUKAR</span>
+                <span class="logo-sub">BARBER SHOP</span>
+            </div>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="fullscreen-menu">
+            <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+    </header>
+
+    <!-- ===== FULLSCREEN NAV ===== -->
+    <nav class="fullscreen-menu" id="fullscreen-menu" aria-hidden="true" aria-label="Main navigation">
+        <button class="close-btn" id="close-btn" aria-label="Close navigation menu">
+            <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <ul role="list">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#services">SERVICES</a></li>
+            <li><a href="#pricing">PRICING</a></li>
+            <li><a href="#portfolio">PORTFOLIO</a></li>
+            <li><a href="#team">TEAM</a></li>
+            <li><a href="#blog">BLOG</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+        <a href="#appointment" class="btn btn-gold mt-4">BOOK APPOINTMENT</a>
+    </nav>
+
+    <main id="main-content">
+
+        <!-- ===== HERO ===== -->
+        <section id="home" class="hero" aria-label="Welcome to Perukar Barber Shop">
+            <div class="hero-overlay" aria-hidden="true"></div>
+            <div class="hero-content">
+                <p class="hero-eyebrow">✦ STAY SHARP, LOOK GOOD ✦</p>
+                <h1 class="hero-title">NYC'S FAVOURITE<br><span class="hero-accent">BARBER SHOP.</span></h1>
+                <p class="hero-meta">BROADWAY ST, NYC &nbsp;|&nbsp; CALL: <a href="tel:+18551004444">855 100 4444</a></p>
+                <a href="#appointment" class="btn btn-white" id="hero-cta">BOOK APPOINTMENT</a>
+            </div>
+            <a href="#about" class="scroll-down" aria-label="Scroll down to about section">
+                <i class="fas fa-arrow-down" aria-hidden="true"></i>
+            </a>
+        </section>
+
+        <!-- ===== ABOUT ===== -->
+        <section id="about" class="about section-light" aria-labelledby="about-heading">
+            <div class="container about-grid">
+                <div class="about-text">
+                    <p class="section-eyebrow">SINCE 2006</p>
+                    <h2 id="about-heading" class="section-title">Perukar<br>Barber Shop</h2>
+                    <p class="about-desc">Come experience a unique and edgy barbershop for all your hair and beard needs. We provide top-quality service in a relaxed, premium environment that keeps you coming back.</p>
+                    <ul class="features-list" role="list">
+                        <li><i class="fas fa-check-circle" aria-hidden="true"></i> Professional and certified master barbers</li>
+                        <li><i class="fas fa-check-circle" aria-hidden="true"></i> Premium grooming products for perfect results</li>
+                        <li><i class="fas fa-check-circle" aria-hidden="true"></i> 100% committed to customer satisfaction</li>
+                        <li><i class="fas fa-check-circle" aria-hidden="true"></i> Walk-ins welcome – no wait, no fuss</li>
+                    </ul>
+                    <a href="#appointment" class="btn btn-dark" style="margin-top:2rem;">BOOK NOW</a>
+                </div>
+                <div class="about-image-wrap">
+                    <div class="about-badge" aria-hidden="true">
+                        <span class="badge-num">18+</span>
+                        <span class="badge-text">Years of<br>Excellence</span>
+                    </div>
+                    <img src="images/barber_about.jpg" alt="Skilled barber giving a professional haircut to a client" loading="lazy" width="500" height="600">
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SERVICES GRID ===== -->
+        <section id="services" class="services section-dark" aria-labelledby="services-heading">
+            <div class="container text-center">
+                <p class="section-eyebrow text-accent">WHAT WE'RE OFFERING</p>
+                <h2 id="services-heading" class="section-title">Our Services</h2>
+                <div class="services-image-grid" role="list">
+                    <div class="service-img-card" role="listitem">
+                        <img src="images/service_haircut.jpg" alt="Professional hair cut service" loading="lazy" width="400" height="300">
+                        <div class="service-img-overlay" aria-hidden="true">
+                            <i class="fas fa-cut"></i>
+                            <h3>Hair Cut</h3>
+                        </div>
+                    </div>
+                    <div class="service-img-card" role="listitem">
+                        <img src="images/service_beard.jpg" alt="Beard trim and styling service" loading="lazy" width="400" height="300">
+                        <div class="service-img-overlay" aria-hidden="true">
+                            <i class="fas fa-user-tie"></i>
+                            <h3>Beard Trim</h3>
+                        </div>
+                    </div>
+                    <div class="service-img-card" role="listitem">
+                        <img src="images/service_hairwash.jpg" alt="Luxury hair wash and scalp massage" loading="lazy" width="400" height="300">
+                        <div class="service-img-overlay" aria-hidden="true">
+                            <i class="fas fa-spa"></i>
+                            <h3>Hair Wash</h3>
+                        </div>
+                    </div>
+                    <div class="service-img-card" role="listitem">
+                        <img src="images/service_kids.jpg" alt="Kids haircut service" loading="lazy" width="400" height="300">
+                        <div class="service-img-overlay" aria-hidden="true">
+                            <i class="fas fa-child"></i>
+                            <h3>Kids Cuts</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ADDITIONAL SERVICES CARDS ===== -->
+        <section class="additional-services section-light" aria-labelledby="extra-services-heading">
+            <div class="container text-center">
+                <p class="section-eyebrow">ALSO AVAILABLE</p>
+                <h2 id="extra-services-heading" class="section-title">We Also Offer</h2>
+                <div class="service-cards-grid">
+                    <article class="service-card">
+                        <div class="service-card-icon" aria-hidden="true"><i class="fas fa-magic"></i></div>
+                        <h3>Moustache Trim</h3>
+                        <p>Precise moustache shaping and styling to perfectly frame your face.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-card-icon" aria-hidden="true"><i class="fas fa-user-tie"></i></div>
+                        <h3>Hot Face Shave</h3>
+                        <p>A traditional straight-razor shave with hot towels and luxury balm.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-card-icon" aria-hidden="true"><i class="fas fa-cut"></i></div>
+                        <h3>Clipper Cut</h3>
+                        <p>Crisp, clean clipper fades and tapers for a modern sharp look.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-card-icon" aria-hidden="true"><i class="fas fa-spa"></i></div>
+                        <h3>Facial & Massage</h3>
+                        <p>Rejuvenating facial treatments and relaxing scalp massages.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PRICING ===== -->
+        <section id="pricing" class="pricing section-light-alt" aria-labelledby="pricing-heading">
+            <div class="container">
+                <div class="text-center">
+                    <p class="section-eyebrow">TRANSPARENT PRICING</p>
+                    <h2 id="pricing-heading" class="section-title">Barber Pricing</h2>
+                </div>
+                <div class="pricing-grid">
+                    <div class="pricing-column">
+                        <div class="pricing-item">
+                            <div class="price-row">
+                                <h3>Wash and Cut</h3>
+                                <div class="dots" aria-hidden="true"></div>
+                                <span class="price">$20</span>
+                            </div>
+                            <p>A thorough wash followed by a precision cut tailored to your style.</p>
+                        </div>
+                        <div class="pricing-item">
+                            <div class="price-row">
+                                <h3>Head Shave with Razor</h3>
+                                <div class="dots" aria-hidden="true"></div>
+                                <span class="price">$30</span>
+                            </div>
+                            <p>A smooth, clean head shave using a premium straight razor and hot towels.</p>
+                        </div>
+                        <div class="pricing-item">
+                            <div class="price-row">
+                                <h3>Long Hair Cut</h3>
+                                <div class="dots" aria-hidden="true"></div>
+                                <span class="price">$45</span>
+                            </div>
+                            <p>Expert cutting and styling for longer hair lengths, with a blow-dry finish.</p>
+                        </div>
+                    </div>
+                    <div class="pricing-column">
+                        <div class="pricing-item">
+                            <div class="price-row">
+                                <h3>Children Wash &amp; Cut</h3>
+                                <div class="dots" aria-hidden="true"></div>
+                                <span class="price">$25</span>
+                            </div>
+                            <p>A gentle, fun experience for kids with a wash and age-appropriate cut.</p>
+                        </div>
+                        <div class="pricing-item">
+                            <div class="price-row">
+                                <h3>Short Beard Tidy</h3>
+                                <div class="dots" aria-hidden="true"></div>
+                                <span class="price">$15</span>
+                            </div>
+                            <p>Clean up and shape your beard line for a sharp, polished appearance.</p>
+                        </div>
+                        <div class="pricing-item">
+                            <div class="price-row">
+                                <h3>Luxury Full Service</h3>
+                                <div class="dots" aria-hidden="true"></div>
+                                <span class="price">$60</span>
+                            </div>
+                            <p>Our premium package: haircut, beard trim, hot shave, scalp massage & more.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PORTFOLIO ===== -->
+        <section id="portfolio" class="portfolio section-light" aria-labelledby="portfolio-heading">
+            <div class="container text-center">
+                <p class="section-eyebrow">OUR WORK</p>
+                <h2 id="portfolio-heading" class="section-title">Portfolio</h2>
+                <div class="portfolio-grid" role="list">
+                    <figure class="portfolio-item" role="listitem">
+                        <button class="portfolio-btn" data-img="images/portfolio1.jpg" data-caption="Fade Cut" aria-label="View Fade Cut fullscreen">
+                            <img src="images/portfolio1.jpg" alt="Fade haircut result" loading="lazy" width="400" height="400">
+                            <span class="portfolio-hover"><i class="fas fa-search-plus"></i> Fade Cut</span>
+                        </button>
+                    </figure>
+                    <figure class="portfolio-item" role="listitem">
+                        <button class="portfolio-btn" data-img="images/portfolio2.jpg" data-caption="Pompadour" aria-label="View Pompadour fullscreen">
+                            <img src="images/portfolio2.jpg" alt="Pompadour hairstyle result" loading="lazy" width="400" height="400">
+                            <span class="portfolio-hover"><i class="fas fa-search-plus"></i> Pompadour</span>
+                        </button>
+                    </figure>
+                    <figure class="portfolio-item" role="listitem">
+                        <button class="portfolio-btn" data-img="images/portfolio3.jpg" data-caption="Head Shave" aria-label="View Head Shave fullscreen">
+                            <img src="images/portfolio3.jpg" alt="Head shave with beard" loading="lazy" width="400" height="400">
+                            <span class="portfolio-hover"><i class="fas fa-search-plus"></i> Head Shave</span>
+                        </button>
+                    </figure>
+                    <figure class="portfolio-item" role="listitem">
+                        <button class="portfolio-btn" data-img="images/portfolio4.jpg" data-caption="Modern Quiff" aria-label="View Modern Quiff fullscreen">
+                            <img src="images/portfolio4.jpg" alt="Modern quiff haircut result" loading="lazy" width="400" height="400">
+                            <span class="portfolio-hover"><i class="fas fa-search-plus"></i> Modern Quiff</span>
+                        </button>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TEAM ===== -->
+        <section id="team" class="team section-dark" aria-labelledby="team-heading">
+            <div class="container text-center">
+                <p class="section-eyebrow text-accent">OUR BARBERS</p>
+                <h2 id="team-heading" class="section-title">Meet The Team</h2>
+                <div class="team-grid">
+                    <article class="team-card">
+                        <div class="team-img-wrap">
+                            <img src="images/team1.jpg" alt="Philip Brown, Barber at Perukar" loading="lazy" width="300" height="400">
+                            <div class="team-socials" aria-label="Philip Brown social links">
+                                <a href="#" aria-label="Philip's Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                                <a href="#" aria-label="Philip's Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-info">
+                            <h3>Philip Brown</h3>
+                            <p>Barber</p>
+                        </div>
+                    </article>
+                    <article class="team-card featured-team">
+                        <div class="team-img-wrap">
+                            <img src="images/team2.jpg" alt="Andreas Brown, Master Barber at Perukar" loading="lazy" width="300" height="400">
+                            <div class="team-socials" aria-label="Andreas Brown social links">
+                                <a href="#" aria-label="Andreas's Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                                <a href="#" aria-label="Andreas's Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-info">
+                            <h3>Andreas Brown</h3>
+                            <p>Master Barber</p>
+                        </div>
+                    </article>
+                    <article class="team-card">
+                        <div class="team-img-wrap">
+                            <img src="images/team1.jpg" alt="John Doe, Stylist at Perukar" loading="lazy" width="300" height="400">
+                            <div class="team-socials" aria-label="John Doe social links">
+                                <a href="#" aria-label="John's Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                                <a href="#" aria-label="John's Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-info">
+                            <h3>John Doe</h3>
+                            <p>Stylist</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== BLOG ===== -->
+        <section id="blog" class="blog section-light" aria-labelledby="blog-heading">
+            <div class="container text-center">
+                <p class="section-eyebrow">LATEST NEWS</p>
+                <h2 id="blog-heading" class="section-title">News &amp; Blog</h2>
+                <div class="blog-grid">
+                    <article class="blog-card" data-blog="hair">
+                        <div class="blog-img-wrap">
+                            <div class="blog-img" style="background-image: url('images/portfolio1.jpg');" role="img" aria-label="Hair Care blog post cover"></div>
+                            <div class="blog-date" aria-label="Published December 29">
+                                <span class="blog-month">DEC</span>
+                                <span class="blog-day">29</span>
+                            </div>
+                        </div>
+                        <div class="blog-content">
+                            <p class="blog-category">HAIR CARE</p>
+                            <h3>The Ultimate Hair Care Routine for Any Hair Type</h3>
+                            <button class="blog-read-more" data-blog="hair" aria-label="Read more about hair care routine">Read More <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                        </div>
+                    </article>
+                    <article class="blog-card" data-blog="beard">
+                        <div class="blog-img-wrap">
+                            <div class="blog-img" style="background-image: url('images/portfolio2.jpg');" role="img" aria-label="Beard care blog post cover"></div>
+                            <div class="blog-date" aria-label="Published December 27">
+                                <span class="blog-month">DEC</span>
+                                <span class="blog-day">27</span>
+                            </div>
+                        </div>
+                        <div class="blog-content">
+                            <p class="blog-category">BEARD</p>
+                            <h3>Common Mistakes That Damage Your Beard Growth</h3>
+                            <button class="blog-read-more" data-blog="beard" aria-label="Read more about beard care mistakes">Read More <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                        </div>
+                    </article>
+                    <article class="blog-card" data-blog="wedding">
+                        <div class="blog-img-wrap">
+                            <div class="blog-img" style="background-image: url('images/portfolio3.jpg');" role="img" aria-label="Wedding grooming blog post cover"></div>
+                            <div class="blog-date" aria-label="Published December 22">
+                                <span class="blog-month">DEC</span>
+                                <span class="blog-day">22</span>
+                            </div>
+                        </div>
+                        <div class="blog-content">
+                            <p class="blog-category">WEDDING</p>
+                            <h3>Best Groom Grooming Tips for Your Big Day</h3>
+                            <button class="blog-read-more" data-blog="wedding" aria-label="Read more about wedding grooming tips">Read More <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== APPOINTMENT ===== -->
+        <section id="appointment" class="appointment section-light-alt" aria-labelledby="appointment-heading">
+            <div class="container appointment-grid">
+                <div class="appointment-text">
+                    <div class="stars" aria-label="5 star rating">
+                        <i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i><i class="fas fa-star" aria-hidden="true"></i>
+                    </div>
+                    <h2 id="appointment-heading" class="section-title">NYC's Best Barbers &amp; Hair Cutting Salon.</h2>
+                    <p class="appointment-sub">Trusted by thousands of clients since 2006. Book your seat at the chair today – we'll make sure you leave looking your best.</p>
+                    <div class="contact-highlight">
+                        <div class="contact-icon" aria-hidden="true"><i class="fas fa-cut"></i></div>
+                        <div>
+                            <p class="contact-label">BOOK BY PHONE</p>
+                            <a href="tel:+18551004444" class="contact-phone">855 100 4444</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="appointment-form-box">
+                    <h3 class="form-title">Make An Appointment</h3>
+                    <form id="bookingForm" novalidate aria-label="Appointment booking form">
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="booking-name">Full Name</label>
+                                <input type="text" id="booking-name" placeholder="e.g. John Smith" aria-required="true" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="booking-phone">Phone Number</label>
+                                <input type="tel" id="booking-phone" placeholder="e.g. 855 100 4444" aria-required="true" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="booking-date">Preferred Date</label>
+                                <input type="date" id="booking-date" aria-required="true" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="booking-time">Preferred Time</label>
+                                <select id="booking-time" aria-required="true" required>
+                                    <option value="" disabled selected>Select a time</option>
+                                    <option value="10:00">10:00 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="13:00">01:00 PM</option>
+                                    <option value="14:00">02:00 PM</option>
+                                    <option value="16:00">04:00 PM</option>
+                                    <option value="18:00">06:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="input-group full-width">
+                            <label for="booking-service">Select Service</label>
+                            <select id="booking-service" aria-required="true" required>
+                                <option value="" disabled selected>Choose a service</option>
+                                <option value="wash-cut">Wash and Cut – $20</option>
+                                <option value="head-shave">Head Shave with Razor – $30</option>
+                                <option value="long-hair">Long Hair Cut – $45</option>
+                                <option value="kids">Children Wash &amp; Cut – $25</option>
+                                <option value="beard">Short Beard Tidy – $15</option>
+                                <option value="luxury">Luxury Full Service – $60</option>
+                            </select>
+                        </div>
+                        <div class="input-group full-width">
+                            <label for="booking-barber">Choose Your Barber</label>
+                            <select id="booking-barber" aria-required="true" required>
+                                <option value="" disabled selected>Any available barber</option>
+                                <option value="philip">Philip Brown – Barber</option>
+                                <option value="andreas">Andreas Brown – Master Barber</option>
+                                <option value="john">John Doe – Stylist</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-dark full-width" id="submit-btn">MAKE APPOINTMENT</button>
+                        <p class="form-note" id="form-status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="contact" class="footer section-dark" role="contentinfo">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <i class="fas fa-cut" aria-hidden="true"></i>
+                    <span>PERUKAR</span>
+                </div>
+                <address class="footer-address">
+                    0665 Broadway NY,<br>New York 10001,<br>United States of America
+                </address>
+                <a href="tel:+18551004444" class="footer-phone">855 100 4444</a>
+                <a href="mailto:info@barber.com" class="footer-email text-accent">info@barber.com</a>
+                <div class="social-icons" aria-label="Social media links">
+                    <a href="#" aria-label="Follow us on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="Follow us on Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="Subscribe on YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="Like us on Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-title">Working Hours</h3>
+                <ul class="work-time" role="list" aria-label="Opening hours">
+                    <li><span>Monday</span> <span>10:00 – 20:00</span></li>
+                    <li><span>Tuesday</span> <span>10:00 – 20:00</span></li>
+                    <li><span>Wednesday</span> <span>10:00 – 20:00</span></li>
+                    <li><span>Thursday</span> <span>10:00 – 20:00</span></li>
+                    <li><span>Friday</span> <span>10:00 – 20:00</span></li>
+                    <li><span>Saturday</span> <span>10:00 – 18:00</span></li>
+                    <li class="closed"><span>Sunday / Holiday</span> <span>Closed</span></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-title">Newsletter</h3>
+                <p>Subscribe to receive exclusive offers, news, and gift certificates straight to your inbox.</p>
+                <form class="subscribe-form" id="subscribeForm" novalidate aria-label="Newsletter subscription form">
+                    <label for="sub-email" class="sr-only">Your email address</label>
+                    <input type="email" id="sub-email" placeholder="Your email address" aria-required="true" required>
+                    <button type="submit" aria-label="Subscribe to newsletter">SUBSCRIBE</button>
+                </form>
+                <p class="form-note" id="sub-status" aria-live="polite"></p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; <span id="current-year"></span> Perukar Barber Shop. All Rights Reserved. &nbsp;|&nbsp; Barber Shop Website Demo</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+        <i class="fas fa-chevron-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- ===== PORTFOLIO LIGHTBOX MODAL ===== -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Portfolio image viewer" aria-hidden="true">
+        <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+        <div class="lightbox-inner">
+            <button class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+            <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">
+                <i class="fas fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <div class="lightbox-img-wrap">
+                <img src="" id="lightbox-img" alt="" class="lightbox-img">
+                <p class="lightbox-caption" id="lightbox-caption"></p>
+            </div>
+            <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">
+                <i class="fas fa-chevron-right" aria-hidden="true"></i>
+            </button>
+            <div class="lightbox-counter" id="lightbox-counter"></div>
+        </div>
+    </div>
+
+    <!-- ===== BLOG READER MODAL ===== -->
+    <div class="blog-modal" id="blog-modal" role="dialog" aria-modal="true" aria-labelledby="blog-modal-title" aria-hidden="true">
+        <div class="blog-modal-backdrop" id="blog-modal-backdrop"></div>
+        <div class="blog-modal-inner">
+            <button class="blog-modal-close" id="blog-modal-close" aria-label="Close blog post">
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+            <div class="blog-modal-header" id="blog-modal-header"></div>
+            <div class="blog-modal-body">
+                <span class="blog-modal-cat" id="blog-modal-cat"></span>
+                <h2 class="blog-modal-title" id="blog-modal-title"></h2>
+                <p class="blog-modal-meta" id="blog-modal-meta"></p>
+                <div class="blog-modal-content" id="blog-modal-content"></div>
+                <a href="#appointment" class="btn btn-dark" id="blog-modal-cta" style="margin-top:2rem; display:inline-block;">BOOK AN APPOINTMENT</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
